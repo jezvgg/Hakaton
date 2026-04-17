@@ -1,0 +1,13 @@
+[project]
+name = "hakaton"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bm25s>=0.3.3",
+    "httpx>=0.28.1",
+    "numpy>=2.4.4",
+    "onnxruntime>=1.24.4",
+    "starlite>=1.51.16",
+]
